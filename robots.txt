@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://arbor.kalmarium.com/sitemap.xml
